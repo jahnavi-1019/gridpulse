@@ -1,0 +1,72 @@
+# ==============================================================================
+# GridPulse .gitignore
+# ==============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Node / React / Vite Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Scala / sbt / Spark ---
+spark-scala/target/
+spark-scala/project/target/
+spark-scala/project/project/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# --- Large Raw & Interim Datasets (exceed GitHub 100 MB limit) ---
+# See dataset/README.md for data acquisition and local placement instructions.
+dataset/*.csv
+!dataset/Missing_Data_Sensitivity_Summary.csv
+dataset/cb_2022_us_county_500k/
+data/raw/
+data/interim/
+
+# --- Local Experiment Tracking & Scratch Plots ---
+artifacts/mlflow.db
+mlruns/
+mlartifacts/
+artifacts/plots/test_*.png
+artifacts/plots/*_backup.png
+artifacts/plots/*_clean_white.png
+artifacts/plots/*_perfect_white.png
+artifacts/plots/*_tonemapped*.png
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Secrets & Local Environment ---
+.env
+.env.*
+!.env.example
+
+# --- IDE, OS & Agent Artifacts ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+.licenses/

@@ -1,0 +1,5 @@
+completeness_tier,Total_Observations,Median_Abs_Difference,Median_Relative_Difference
+100% Complete,27010031,0,0
+75% - 99% Complete,11776430,1.133928571,18.75
+50% - 74% Complete,14711002,2,43.75
+< 50% Complete,38024562,2.25,75

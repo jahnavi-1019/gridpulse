@@ -1,0 +1,12 @@
+[project]
+name = "gridpulse"
+version = "1.0.0"
+description = "Spatiotemporal, weather-aware power outage forecasting and regional reliability assessment across 3,010 contiguous US counties."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra"

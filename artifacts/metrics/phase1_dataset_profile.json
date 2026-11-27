@@ -1,0 +1,731 @@
+{
+  "generated_at_utc": "2026-11-22T11:50:15Z",
+  "elapsed_seconds": 5.19,
+  "datasets": {
+    "Eagle_I_US_2024_with_VTEC_Updated.csv": {
+      "filename": "Eagle_I_US_2024_with_VTEC_Updated.csv",
+      "file_size_bytes": 366933304,
+      "row_count": 3572394,
+      "column_count": 17,
+      "schema": {
+        "fips_code": "Int64",
+        "Hour": "String",
+        "max_rolling_avg": "Float64",
+        "state": "String",
+        "county": "String",
+        "median_sum": "Float64",
+        "new_event_no": "Int64",
+        "evDur_Hr": "Int64",
+        "evDur_day": "Int64",
+        "Max_outage": "Float64",
+        "source_completeness_pct": "Float64",
+        "event_mean_completeness_pct": "Float64",
+        "event_min_completeness_pct": "Float64",
+        "WFO": "String",
+        "Matched_Events": "String",
+        "Matched_Count": "Int64",
+        "ts": "Datetime(time_unit='us', time_zone=None)"
+      },
+      "null_or_none_counts": {
+        "fips_code": 0,
+        "Hour": 0,
+        "max_rolling_avg": 0,
+        "state": 0,
+        "county": 0,
+        "median_sum": 0,
+        "new_event_no": 0,
+        "evDur_Hr": 0,
+        "evDur_day": 0,
+        "Max_outage": 0,
+        "source_completeness_pct": 0,
+        "event_mean_completeness_pct": 0,
+        "event_min_completeness_pct": 0,
+        "WFO": 0,
+        "Matched_Events": 0,
+        "Matched_Count": 0,
+        "ts": 0
+      },
+      "min_timestamp": "2015-01-02 03:00:00Z",
+      "max_timestamp": "2023-01-03 01:00:00Z",
+      "unique_keys": {
+        "fips_code": 3010,
+        "state": 49,
+        "WFO": 115,
+        "county_events_(fips_code,new_event_no)": 1374112,
+        "duplicate_(fips_code,Hour)_pairs": 0
+      },
+      "summary_stats": {
+        "yearly_breakdown": [
+          {
+            "year": 2015,
+            "outage_hour_rows": 290964,
+            "unique_counties": 2428,
+            "mean_hourly_outage": 132.29,
+            "peak_event_outage": 109848.62,
+            "mean_event_duration_hr": 12.44,
+            "mean_completeness_pct": 57.67
+          },
+          {
+            "year": 2016,
+            "outage_hour_rows": 305078,
+            "unique_counties": 2340,
+            "mean_hourly_outage": 131.7,
+            "peak_event_outage": 239367.5,
+            "mean_event_duration_hr": 12.81,
+            "mean_completeness_pct": 58.57
+          },
+          {
+            "year": 2017,
+            "outage_hour_rows": 354540,
+            "unique_counties": 2635,
+            "mean_hourly_outage": 383.78,
+            "peak_event_outage": 934675.0,
+            "mean_event_duration_hr": 17.02,
+            "mean_completeness_pct": 61.13
+          },
+          {
+            "year": 2018,
+            "outage_hour_rows": 470789,
+            "unique_counties": 2733,
+            "mean_hourly_outage": 166.36,
+            "peak_event_outage": 145744.81,
+            "mean_event_duration_hr": 13.29,
+            "mean_completeness_pct": 60.33
+          },
+          {
+            "year": 2019,
+            "outage_hour_rows": 547431,
+            "unique_counties": 2878,
+            "mean_hourly_outage": 139.21,
+            "peak_event_outage": 300221.0,
+            "mean_event_duration_hr": 19.33,
+            "mean_completeness_pct": 62.98
+          },
+          {
+            "year": 2020,
+            "outage_hour_rows": 517024,
+            "unique_counties": 2974,
+            "mean_hourly_outage": 297.86,
+            "peak_event_outage": 277922.0,
+            "mean_event_duration_hr": 20.68,
+            "mean_completeness_pct": 64.04
+          },
+          {
+            "year": 2021,
+            "outage_hour_rows": 524116,
+            "unique_counties": 2930,
+            "mean_hourly_outage": 765.49,
+            "peak_event_outage": 359049.31,
+            "mean_event_duration_hr": 33.35,
+            "mean_completeness_pct": 64.82
+          },
+          {
+            "year": 2022,
+            "outage_hour_rows": 560808,
+            "unique_counties": 2956,
+            "mean_hourly_outage": 158.76,
+            "peak_event_outage": 447790.31,
+            "mean_event_duration_hr": 12.4,
+            "mean_completeness_pct": 62.61
+          },
+          {
+            "year": 2023,
+            "outage_hour_rows": 1644,
+            "unique_counties": 116,
+            "mean_hourly_outage": 1483.43,
+            "peak_event_outage": 145506.0,
+            "mean_event_duration_hr": 25.44,
+            "mean_completeness_pct": 71.67
+          }
+        ],
+        "numerical_distributions": {
+          "max_rolling_avg": {
+            "min": 0.0625,
+            "p25": 0.875,
+            "median": 4.375,
+            "mean": 284.3862,
+            "p75": 37.5,
+            "p95": 614.25,
+            "max": 840141.875
+          },
+          "median_sum": {
+            "min": 0.3125,
+            "p25": 4.8125,
+            "median": 8.875,
+            "mean": 23.8807,
+            "p75": 18.0625,
+            "p95": 75.0,
+            "max": 2199.0625
+          },
+          "evDur_Hr": {
+            "min": 1.0,
+            "p25": 4.0,
+            "median": 7.0,
+            "mean": 18.354,
+            "p75": 14.0,
+            "p95": 50.0,
+            "max": 3133.0
+          },
+          "evDur_day": {
+            "min": 0.0,
+            "p25": 0.0,
+            "median": 0.0,
+            "mean": 0.6436,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 131.0
+          },
+          "Max_outage": {
+            "min": 0.0625,
+            "p25": 1.5,
+            "median": 11.125,
+            "mean": 840.2361,
+            "p75": 131.75,
+            "p95": 2080.875,
+            "max": 934675.0
+          },
+          "source_completeness_pct": {
+            "min": 6.25,
+            "p25": 31.25,
+            "median": 62.5,
+            "mean": 62.0063,
+            "p75": 100.0,
+            "p95": 100.0,
+            "max": 100.0
+          },
+          "event_mean_completeness_pct": {
+            "min": 6.25,
+            "p25": 40.625,
+            "median": 68.181818182,
+            "mean": 63.8406,
+            "p75": 89.61038961,
+            "p95": 100.0,
+            "max": 100.0
+          },
+          "event_min_completeness_pct": {
+            "min": 6.25,
+            "p25": 12.5,
+            "median": 18.75,
+            "mean": 34.0203,
+            "p75": 50.0,
+            "p95": 100.0,
+            "max": 100.0
+          },
+          "Matched_Count": {
+            "min": 1.0,
+            "p25": 1.0,
+            "median": 1.0,
+            "mean": 1.146,
+            "p75": 1.0,
+            "p95": 2.0,
+            "max": 5.0
+          }
+        },
+        "top_15_matched_vtec_events": [
+          {
+            "Matched_Events": "SV",
+            "len": 1476827
+          },
+          {
+            "Matched_Events": "HT",
+            "len": 409974
+          },
+          {
+            "Matched_Events": "WI",
+            "len": 344684
+          },
+          {
+            "Matched_Events": "WW",
+            "len": 268955
+          },
+          {
+            "Matched_Events": "SV; TO",
+            "len": 200934
+          },
+          {
+            "Matched_Events": "FW",
+            "len": 137494
+          },
+          {
+            "Matched_Events": "TR",
+            "len": 89214
+          },
+          {
+            "Matched_Events": "TO",
+            "len": 85853
+          },
+          {
+            "Matched_Events": "FZ",
+            "len": 80921
+          },
+          {
+            "Matched_Events": "WC",
+            "len": 65537
+          },
+          {
+            "Matched_Events": "EH; HT",
+            "len": 48413
+          },
+          {
+            "Matched_Events": "EH",
+            "len": 37109
+          },
+          {
+            "Matched_Events": "WS",
+            "len": 36721
+          },
+          {
+            "Matched_Events": "HT; SV",
+            "len": 36202
+          },
+          {
+            "Matched_Events": "WS; WW",
+            "len": 35407
+          }
+        ],
+        "event_invariants": {
+          "evDur_Hr_constant_within_county_event_pct": 100.0,
+          "Max_outage_constant_within_county_event_pct": 100.0
+        }
+      },
+      "notes": [
+        "Actual timestamp coverage is 2015-01-02T03:00:00Z to 2023-01-03T01:00:00Z (8 full years 2015-2022 plus 1,644 rows in Jan 1-3, 2023). Does NOT contain 2024 outage records despite the filename.",
+        "Zero duplicate (fips_code, Hour) pairs and zero null values across all 16 columns.",
+        "(fips_code, new_event_no) uniquely identifies 1,374,112 county-level outage events. Within each (fips_code, new_event_no), evDur_Hr and Max_outage are 100% constant event-level summary attributes.",
+        "Every record in this file represents an active outage hour where Matched_Count >= 1 and source_completeness_pct >= 6.25%."
+      ]
+    },
+    "EAGLEI_Source_Record_Availability.csv": {
+      "filename": "EAGLEI_Source_Record_Availability.csv",
+      "file_size_bytes": 32427674,
+      "row_count": 1048575,
+      "column_count": 7,
+      "schema": {
+        "fips_code": "Int64",
+        "Date": "String",
+        "expected_15min_records": "Int64",
+        "observed_15min_records": "Int64",
+        "missing_15min_records": "Int64",
+        "source_record_availability_pct": "Float64",
+        "parsed_date": "Date"
+      },
+      "null_or_none_counts": {
+        "fips_code": 0,
+        "Date": 0,
+        "expected_15min_records": 0,
+        "observed_15min_records": 0,
+        "missing_15min_records": 0,
+        "source_record_availability_pct": 0,
+        "parsed_date": 0
+      },
+      "min_timestamp": "2015-01-01",
+      "max_timestamp": "2024-12-31",
+      "unique_keys": {
+        "fips_code": 288,
+        "min_fips_code": 1001,
+        "max_fips_code": 12033
+      },
+      "summary_stats": {
+        "mean_availability_pct": 23.4507,
+        "median_availability_pct": 8.333,
+        "yearly_breakdown": [
+          {
+            "year": 2015,
+            "county_days": 104919,
+            "unique_counties": 288,
+            "mean_avail_pct": 11.807,
+            "days_100pct": 1784,
+            "days_ge75pct": 5924,
+            "days_ge50pct": 9846,
+            "days_0pct": 68284
+          },
+          {
+            "year": 2016,
+            "county_days": 105042,
+            "unique_counties": 287,
+            "mean_avail_pct": 11.631,
+            "days_100pct": 1967,
+            "days_ge75pct": 5859,
+            "days_ge50pct": 9511,
+            "days_0pct": 68397
+          },
+          {
+            "year": 2017,
+            "county_days": 104755,
+            "unique_counties": 287,
+            "mean_avail_pct": 12.601,
+            "days_100pct": 2152,
+            "days_ge75pct": 5592,
+            "days_ge50pct": 9929,
+            "days_0pct": 63023
+          },
+          {
+            "year": 2018,
+            "county_days": 104755,
+            "unique_counties": 287,
+            "mean_avail_pct": 21.61,
+            "days_100pct": 3241,
+            "days_ge75pct": 9840,
+            "days_ge50pct": 17830,
+            "days_0pct": 40675
+          },
+          {
+            "year": 2019,
+            "county_days": 104755,
+            "unique_counties": 287,
+            "mean_avail_pct": 27.359,
+            "days_100pct": 5479,
+            "days_ge75pct": 14518,
+            "days_ge50pct": 23632,
+            "days_0pct": 31372
+          },
+          {
+            "year": 2020,
+            "county_days": 105042,
+            "unique_counties": 287,
+            "mean_avail_pct": 29.14,
+            "days_100pct": 6492,
+            "days_ge75pct": 15249,
+            "days_ge50pct": 24802,
+            "days_0pct": 27039
+          },
+          {
+            "year": 2021,
+            "county_days": 104755,
+            "unique_counties": 287,
+            "mean_avail_pct": 29.229,
+            "days_100pct": 6901,
+            "days_ge75pct": 15817,
+            "days_ge50pct": 25334,
+            "days_0pct": 28063
+          },
+          {
+            "year": 2022,
+            "county_days": 104755,
+            "unique_counties": 287,
+            "mean_avail_pct": 26.762,
+            "days_100pct": 6012,
+            "days_ge75pct": 14157,
+            "days_ge50pct": 23335,
+            "days_0pct": 35807
+          },
+          {
+            "year": 2023,
+            "county_days": 104755,
+            "unique_counties": 287,
+            "mean_avail_pct": 32.628,
+            "days_100pct": 9808,
+            "days_ge75pct": 18716,
+            "days_ge50pct": 28656,
+            "days_0pct": 22371
+          },
+          {
+            "year": 2024,
+            "county_days": 105042,
+            "unique_counties": 287,
+            "mean_avail_pct": 31.753,
+            "days_100pct": 7866,
+            "days_ge75pct": 16996,
+            "days_ge50pct": 27582,
+            "days_0pct": 22990
+          }
+        ]
+      },
+      "notes": [
+        "Contains exactly 1,048,575 data rows (1,048,576 lines including header), indicating upstream export truncation at the Microsoft Excel 1,048,576-row limit.",
+        "Covers 288 unique counties (FIPS 1001 to 12033 across AL, AR, CA, CO, CT, DC, FL) over the full 2015-01-01 to 2024-12-31 daily range.",
+        "Provides daily 15-minute record availability (expected_15min_records=96 per day) for those 288 counties."
+      ]
+    },
+    "Missing_Data_Sensitivity_Summary.csv": {
+      "filename": "Missing_Data_Sensitivity_Summary.csv",
+      "file_size_bytes": 232,
+      "row_count": 4,
+      "column_count": 4,
+      "schema": {
+        "completeness_tier": "String",
+        "Total_Observations": "Int64",
+        "Median_Abs_Difference": "Float64",
+        "Median_Relative_Difference": "Float64"
+      },
+      "null_or_none_counts": {
+        "completeness_tier": 0,
+        "Total_Observations": 0,
+        "Median_Abs_Difference": 0,
+        "Median_Relative_Difference": 0
+      },
+      "min_timestamp": null,
+      "max_timestamp": null,
+      "unique_keys": {
+        "completeness_tier": 4
+      },
+      "summary_stats": {
+        "total_observations_across_tiers": 91522025,
+        "tiers": [
+          {
+            "completeness_tier": "100% Complete",
+            "Total_Observations": 27010031,
+            "Median_Abs_Difference": 0.0,
+            "Median_Relative_Difference": 0.0
+          },
+          {
+            "completeness_tier": "75% - 99% Complete",
+            "Total_Observations": 11776430,
+            "Median_Abs_Difference": 1.133928571,
+            "Median_Relative_Difference": 18.75
+          },
+          {
+            "completeness_tier": "50% - 74% Complete",
+            "Total_Observations": 14711002,
+            "Median_Abs_Difference": 2.0,
+            "Median_Relative_Difference": 43.75
+          },
+          {
+            "completeness_tier": "< 50% Complete",
+            "Total_Observations": 38024562,
+            "Median_Abs_Difference": 2.25,
+            "Median_Relative_Difference": 75.0
+          }
+        ]
+      },
+      "notes": [
+        "Quantifies outage magnitude estimation error across 4 source-completeness tiers.",
+        "100% Complete has 0.0 median relative difference; 75%-99% has 18.75%; 50%-74% has 43.75%; <50% has 75.0%.",
+        "Total observations summarized across all tiers = 91,522,025 county-hour observations."
+      ]
+    },
+    "NWS_WARNINGS_COMBINED_data_Updated.csv": {
+      "filename": "NWS_WARNINGS_COMBINED_data_Updated.csv",
+      "file_size_bytes": 832283249,
+      "row_count": 4152437,
+      "column_count": 24,
+      "schema": {
+        "WFO": "String",
+        "ISSUED": "String",
+        "EXPIRED": "String",
+        "INIT_ISS": "String",
+        "INIT_EXP": "String",
+        "PHENOM": "String",
+        "GTYPE": "String",
+        "SIG": "String",
+        "ETN": "Int64",
+        "STATUS": "String",
+        "NWS_UGC": "String",
+        "AREA_KM2": "Float64",
+        "UPDATED": "String",
+        "HVTEC_NWSLI": "String",
+        "HVTEC_SEVERITY": "String",
+        "HVTEC_CAUSE": "String",
+        "HVTEC_RECORD": "String",
+        "IS_EMERGENCY": "Boolean",
+        "POLYBEGIN": "String",
+        "POLYEND": "String",
+        "WINDTAG": "String",
+        "HAILTAG": "String",
+        "TORNADOTAG": "String",
+        "DAMAGETAG": "String"
+      },
+      "null_or_none_counts": {
+        "WFO": 0,
+        "ISSUED": 0,
+        "EXPIRED": 0,
+        "INIT_ISS": 0,
+        "INIT_EXP": 663,
+        "PHENOM": 0,
+        "GTYPE": 0,
+        "SIG": 0,
+        "ETN": 0,
+        "STATUS": 0,
+        "NWS_UGC": 470289,
+        "AREA_KM2": 0,
+        "UPDATED": 0,
+        "HVTEC_NWSLI": 3341587,
+        "HVTEC_SEVERITY": 3342844,
+        "HVTEC_CAUSE": 3342844,
+        "HVTEC_RECORD": 3342844,
+        "IS_EMERGENCY": 0,
+        "POLYBEGIN": 3682148,
+        "POLYEND": 3682148,
+        "WINDTAG": 3921985,
+        "HAILTAG": 3895777,
+        "TORNADOTAG": 4108947,
+        "DAMAGETAG": 4137528
+      },
+      "min_timestamp": "2015-01-01 00:13:00Z",
+      "max_timestamp": "2024-12-31 23:55:00Z",
+      "unique_keys": {
+        "WFO": 125,
+        "PHENOM": 59,
+        "SIG": 5,
+        "GTYPE": 2,
+        "NWS_UGC": 8780
+      },
+      "summary_stats": {
+        "yearly_breakdown": [
+          {
+            "year": 2015,
+            "len": 397463
+          },
+          {
+            "year": 2016,
+            "len": 364738
+          },
+          {
+            "year": 2017,
+            "len": 385244
+          },
+          {
+            "year": 2018,
+            "len": 407904
+          },
+          {
+            "year": 2019,
+            "len": 436773
+          },
+          {
+            "year": 2020,
+            "len": 390642
+          },
+          {
+            "year": 2021,
+            "len": 397340
+          },
+          {
+            "year": 2022,
+            "len": 437447
+          },
+          {
+            "year": 2023,
+            "len": 464110
+          },
+          {
+            "year": 2024,
+            "len": 470776
+          }
+        ],
+        "top_20_phenomena": [
+          {
+            "PHENOM": "SV",
+            "len": 885228
+          },
+          {
+            "PHENOM": "FA",
+            "len": 453695
+          },
+          {
+            "PHENOM": "SC",
+            "len": 266479
+          },
+          {
+            "PHENOM": "FG",
+            "len": 230700
+          },
+          {
+            "PHENOM": "WI",
+            "len": 225321
+          },
+          {
+            "PHENOM": "FF",
+            "len": 217215
+          },
+          {
+            "PHENOM": "WW",
+            "len": 216509
+          },
+          {
+            "PHENOM": "MA",
+            "len": 191589
+          },
+          {
+            "PHENOM": "TO",
+            "len": 165495
+          },
+          {
+            "PHENOM": "FW",
+            "len": 147957
+          },
+          {
+            "PHENOM": "HT",
+            "len": 146755
+          },
+          {
+            "PHENOM": "FL",
+            "len": 139938
+          },
+          {
+            "PHENOM": "WS",
+            "len": 118890
+          },
+          {
+            "PHENOM": "FZ",
+            "len": 117423
+          },
+          {
+            "PHENOM": "GL",
+            "len": 107517
+          },
+          {
+            "PHENOM": "WC",
+            "len": 84517
+          },
+          {
+            "PHENOM": "HW",
+            "len": 68208
+          },
+          {
+            "PHENOM": "FR",
+            "len": 64884
+          },
+          {
+            "PHENOM": "EH",
+            "len": 46725
+          },
+          {
+            "PHENOM": "CF",
+            "len": 43355
+          }
+        ],
+        "gtype_distribution": [
+          {
+            "GTYPE": "C",
+            "len": 3682148
+          },
+          {
+            "GTYPE": "P",
+            "len": 470289
+          }
+        ],
+        "significance_distribution": [
+          {
+            "SIG": "W",
+            "len": 1744191
+          },
+          {
+            "SIG": "Y",
+            "len": 1680215
+          },
+          {
+            "SIG": "A",
+            "len": 681204
+          },
+          {
+            "SIG": "S",
+            "len": 46784
+          },
+          {
+            "SIG": "O",
+            "len": 43
+          }
+        ]
+      },
+      "notes": [
+        "Covers full 10-year window 2015-01-01 to 2024-12-31 (4,152,437 warning records across 125 WFOs and 59 VTEC phenomena).",
+        "Contains mixed timestamp formats ('YYYY-MM-DD HH:MM' for 2015-2022 and 'M/D/YYYY H:MM' for 2023-2024); requires dual-pattern UTC timestamp parsing.",
+        "3,682,148 records have GTYPE='C' (UGC county/forecast-zone geography via NWS_UGC, where 1,289,088 are direct county 'SSC###' codes and 2,393,060 are forecast zone 'SSZ###' codes); 470,289 records have GTYPE='P' (polygon warnings mapped via WFO + POLYBEGIN/POLYEND).",
+        "String literal 'None' is used in place of null for optional HVTEC and storm-tag columns (WINDTAG, HAILTAG, TORNADOTAG, DAMAGETAG)."
+      ]
+    }
+  },
+  "shapefile_present_in_workspace": false,
+  "shapefile_paths": []
+}

@@ -1,0 +1,35 @@
+{
+  "total_panel_rows": 114994,
+  "unique_counties": 2997,
+  "splits": [
+    {
+      "split": "test",
+      "n_samples": 17108,
+      "n_counties": 2865,
+      "pos_rate_24h": 0.4848,
+      "pos_rate_48h": 0.6201,
+      "mean_mag_24h": 179.55,
+      "mean_dur_24h": 4.9
+    },
+    {
+      "split": "train",
+      "n_samples": 81388,
+      "n_counties": 2994,
+      "pos_rate_24h": 0.4599,
+      "pos_rate_48h": 0.5917,
+      "mean_mag_24h": 141.27,
+      "mean_dur_24h": 4.58
+    },
+    {
+      "split": "val",
+      "n_samples": 16498,
+      "n_counties": 2792,
+      "pos_rate_24h": 0.4562,
+      "pos_rate_48h": 0.5874,
+      "mean_mag_24h": 152.85,
+      "mean_dur_24h": 4.83
+    }
+  ],
+  "geo_holdout_samples": 16906,
+  "elapsed_seconds": 4.02
+}
